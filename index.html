@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Student Registration Form</title>
+    <style>
+      body {
+        background-color: #0a192f;
+        color: white;
+      }
+
+      input,
+      textarea,
+      select {
+        outline: none;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+      .inline {
+        display: inline-block;
+      }
+      .align-center {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .align-input {
+        width: 275px;
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+      }
+      .align-dob-input {
+        display: flex;
+        gap: 22px;
+        margin-bottom: 5px;
+      }
+      .align-gender-input {
+        display: flex;
+        gap: 45px;
+        margin-bottom: 5px;
+      }
+      .align-address-input {
+        display: flex;
+        align-items: center;
+        gap: 47px;
+        margin-bottom: 5px;
+      }
+      .align-hobbies-input {
+        display: flex;
+        align-items: center;
+        gap: 42px;
+        margin-bottom: 5px;
+      }
+      .align-hobbies-items {
+        display: flex;
+        gap: 8px;
+      }
+      .align-course-input {
+        display: flex;
+        gap: 75px;
+      }
+      .mb-5 {
+        margin-bottom: 5px;
+      }
+
+      .resize-none {
+        resize: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="align-center">
+      <!-- Student registration form title -->
+      <h1>Student Registration Form</h1>
+      <form>
+        <!-- First name input section -->
+        <section class="align-input">
+          <label for="first-name">First name</label>
+          <input
+            type="text"
+            id="first-name"
+            placeholder="Enter your first name"
+            maxlength="30"
+            autofocus
+            required
+          />
+        </section>
+
+        <!-- Last name input section -->
+        <section class="align-input">
+          <label for="last-name">Last name</label>
+          <input
+            type="text"
+            id="last-name"
+            placeholder="Enter your last name"
+            maxlength="30"
+            required
+          />
+        </section>
+
+        <!-- Email input section -->
+        <section class="align-input">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email address"
+            required
+          />
+        </section>
+
+        <!-- Phone number input section -->
+        <section class="align-input">
+          <label for="phone-number">Phone number</label>
+          <input
+            type="tel"
+            id="phone-number"
+            placeholder="Enter your phone number"
+            maxlength="11"
+            pattern="[0-9]{11}"
+            required
+          />
+        </section>
+
+        <!-- Date of birth input section -->
+        <section class="align-dob-input">
+          <label for="dob">Date of birth</label>
+          <input type="date" id="dob" required />
+        </section>
+
+        <!-- Gender input section -->
+        <section class="align-gender-input">
+          <label for="gender">Gender</label>
+          <div>
+            <input type="radio" name="gender" id="male" />
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" />
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="other" />
+            <label for="female">Other</label>
+          </div>
+        </section>
+
+        <!-- Address input section -->
+        <section class="align-address-input">
+          <label for="address">Address</label>
+          <textarea
+            class="resize-none"
+            name="address"
+            id="address"
+            placeholder="Enter your address"
+            rows="2"
+            cols="50"
+            required
+          ></textarea>
+        </section>
+
+        <!-- Country input section -->
+        <section class="align-input">
+          <label for="country">Country</label>
+          <input
+            type="text"
+            id="country"
+            placeholder="Enter your country name"
+            maxlength="30"
+            required
+          />
+        </section>
+
+        <!-- State input section -->
+        <section class="align-input">
+          <label for="state">State</label>
+          <input
+            type="text"
+            id="state"
+            placeholder="Enter your state"
+            maxlength="30"
+            required
+          />
+        </section>
+
+        <!-- City input section -->
+        <section class="align-input">
+          <label for="city">City</label>
+          <input
+            type="text"
+            id="city"
+            placeholder="Enter your city name"
+            maxlength="30"
+            required
+          />
+        </section>
+
+        <!-- Postal code input section -->
+        <section class="align-input">
+          <label for="postal-code">Postal code</label>
+          <input
+            type="number"
+            id="postal-code"
+            placeholder="Enter your postal code"
+            maxlength="6"
+            pattern="[0-9]{6}"
+            required
+          />
+        </section>
+
+        <!-- Hobbies input section -->
+        <section class="align-hobbies-input">
+          <label for="hobbies">Hobbies</label>
+          <div class="inline">
+            <div class="align-hobbies-items">
+              <input type="checkbox" id="drawing" />
+              <label for="drawing">Drawing</label>
+              <input type="checkbox" id="singing" />
+              <label for="singing">Singing</label>
+              <input type="checkbox" id="dancing" />
+              <label for="dancing">Dancing</label>
+            </div>
+            <div>
+              <input type="checkbox" id="sketching" />
+              <label for="sketching">Sketching</label>
+              <input type="checkbox" id="other" />
+              <label for="other">Other</label>
+              <input
+                type="text"
+                name="other"
+                id="other"
+                placeholder="Please specify"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Qualification section -->
+        <section class="text-center mb-5">
+          <!-- Qualification title -->
+          <h3>Qualification</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>S.No</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Passing Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1.</td>
+                <td>Matric</td>
+                <td>
+                  <input type="text" required />
+                </td>
+                <td>
+                  <input type="text" required />
+                </td>
+                <td>
+                  <input type="text" required />
+                </td>
+              </tr>
+              <tr>
+                <td>2.</td>
+                <td>Intermediate</td>
+                <td>
+                  <input type="text" required />
+                </td>
+                <td>
+                  <input type="text" required />
+                </td>
+                <td>
+                  <input type="text" required />
+                </td>
+              </tr>
+              <tr>
+                <td>3.</td>
+                <td>Graduation</td>
+                <td>
+                  <input type="text" required />
+                </td>
+                <td>
+                  <input type="text" required />
+                </td>
+                <td>
+                  <input type="text" required />
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Courses input section -->
+        <section class="align-course-input mb-5">
+          <label for="course">Courses</label>
+          <select id="course" required>
+            <option disabled selected>Select your course</option>
+            <option>AI</option>
+            <option>Web development</option>
+            <option>App development</option>
+            <option>Graphic designing</option>
+            <option>Digital marketing</option>
+          </select>
+        </section>
+
+        <!-- Picture input section -->
+        <section class="mb-5">
+          <label for="picture">Upload your picture</label>
+          <input type="file" id="picture" />
+        </section>
+
+        <!-- Submit & reset button section -->
+        <section class="text-center">
+          <input type="submit" value="submit" />
+          <input type="reset" value="reset" />
+        </section>
+      </form>
+    </main>
+  </body>
+</html>
